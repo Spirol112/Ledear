@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "74LVC1G74DP_125") (type "KiCad") (uri "${KIPRJMOD}/LIB_74LVC1G74DP,125/74LVC1G74DP,125/KiCad/74LVC1G74DP_125.kicad_sym") (options "") (descr ""))
+)

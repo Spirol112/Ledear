@@ -1,0 +1,9 @@
+Manufacturer=Nexperia
+PartNumber=74LVC1G74DP,125
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=8
+Version=9.1
+Released=2018-04-24 15:08:48
+Downloaded=2026-07-05 22:00:14
+3D=Y
