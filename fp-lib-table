@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "my_lib") (type "KiCad") (uri "${KIPRJMOD}/my_lib.pretty") (options "") (descr ""))
 	(lib (name "KiCad") (type "KiCad") (uri "${KIPRJMOD}/LIB_74LVC1G74DP,125/74LVC1G74DP,125/KiCad.pretty") (options "") (descr ""))
+	(lib (name "Battery") (type "KiCad") (uri "${KIPRJMOD}/Battery.pretty") (options "") (descr ""))
 )

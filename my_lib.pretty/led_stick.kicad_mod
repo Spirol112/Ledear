@@ -7,7 +7,7 @@
 		(at 0 13 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "0ea8e3d7-cf87-42af-8dbe-7cf51cf4cc86")
+		(uuid "6e25365e-38f5-4048-b09b-91a24443908b")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "c7b09bbd-ae04-467d-a1df-f8b3d7403753")
+		(uuid "941b6a76-5566-4eb6-8495-ac31cccb2a49")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9f00cd47-ab03-4434-b9ad-00e1b5434c17")
+		(uuid "8da56832-ecbb-48fa-b033-fcc6079cb226")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "19e4c228-c212-4e8d-b24c-927836ef4b18")
+		(uuid "b1f10366-16d8-4080-a33b-95673c19c01e")
 		(effects
 			(font
 				(size 1 1)
@@ -56,24 +56,24 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.5 1.5)
-		(end -2.5 30.5)
+		(start -1.5 1.5)
+		(end -1.5 30.5)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "63c50b39-ecef-4144-9243-7cc85a30982c")
+		(uuid "846eea24-429d-4449-a05b-2b98d9103df5")
 	)
 	(fp_line
-		(start -2.5 30.5)
-		(end 2.5 30.5)
+		(start -1.5 30.5)
+		(end 1.5 30.5)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "8a76efde-f991-49d2-acc8-0719137e697a")
+		(uuid "0d5c573d-f7d8-4b8b-b1b9-8a7b6b635228")
 	)
 	(fp_line
 		(start -1 6)
@@ -83,7 +83,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "364cc256-b717-4e4f-8edb-850de162ceb2")
+		(uuid "956c1869-a4b0-40a8-80ea-ddb3e573ee20")
 	)
 	(fp_line
 		(start -1 23)
@@ -93,7 +93,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "910edcf9-fe82-4833-940d-a38d2918a8e5")
+		(uuid "738746f6-1093-4679-b3a4-d85fa3eb55be")
 	)
 	(fp_line
 		(start 0 24)
@@ -103,17 +103,17 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "a4b78b5f-384c-46d6-bce7-19248221143a")
+		(uuid "622a2952-5e30-4f8a-ae8e-9228bf570d6b")
 	)
 	(fp_line
-		(start 2.5 30.5)
-		(end 2.5 1.5)
+		(start 1.5 30.5)
+		(end 1.5 1.5)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "8b740746-2346-4108-bfba-befb1e3b0cb4")
+		(uuid "57cd289e-35d5-426c-9656-417ef87bde6b")
 	)
 	(fp_line
 		(start 0 0)
@@ -123,13 +123,13 @@
 			(type default)
 		)
 		(layer "Dwgs.User")
-		(uuid "4640335b-33a2-4376-9ec8-25511ccd550e")
+		(uuid "82587ce0-5ece-40b1-8fc8-b1ee2206d381")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "0d5da556-b502-4fa7-8a7c-ed531acae7a9")
+		(uuid "112ffff6-0c4c-4c61-baf3-723c4affaa50")
 		(effects
 			(font
 				(size 1 1)
@@ -142,14 +142,25 @@
 		(size 6 2.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "ccb91cc1-a469-4066-a33f-bba25b4f47f3")
+		(uuid "0ebde815-4c22-437a-b810-e6fd0e337af9")
 	)
 	(pad "2" smd roundrect
 		(at 0 27.5 90)
 		(size 4 2.2)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "0f65ab75-2c87-4a82-ac0c-88ae56bfa71c")
+		(uuid "d5d7e02b-1ace-4bb2-9597-1af2125caac6")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/Led_stick.step"
+		(offset
+			(xyz 0 -4.5 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )
