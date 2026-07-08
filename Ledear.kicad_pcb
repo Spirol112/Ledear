@@ -485,7 +485,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED_stick"
 			(at 0 1 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1154,7 +1154,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Battery"
+		(property "Value" "Battery_cr1025"
 			(at 0 -1 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -1240,6 +1240,12 @@
 		(path "/5faf884b-9460-4ab6-a97f-7ad8b0b8eb8b")
 		(sheetname "/")
 		(sheetfile "Ledear.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1282,7 +1288,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.15)
 			(net "+3V0")
-			(pinfunction "-_2")
+			(pinfunction "+_1")
 			(pintype "passive")
 			(uuid "c9e5b3ee-481f-48d4-bd23-2f6a4180b2de")
 		)
@@ -1315,7 +1321,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Battery"
+		(property "Value" "Battery_cr1025"
 			(at 0 -1 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -1401,6 +1407,12 @@
 		(path "/7e80729b-0f03-4e4f-b12a-e45c01e59820")
 		(sheetname "/")
 		(sheetfile "Ledear.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1443,7 +1455,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.15)
 			(net "+3V0")
-			(pinfunction "-_2")
+			(pinfunction "+_1")
 			(pintype "passive")
 			(uuid "8ef1b4ae-dd0f-46d8-aee4-db5a57b450bb")
 		)
