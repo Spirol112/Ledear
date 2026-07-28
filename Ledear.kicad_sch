@@ -2701,7 +2701,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "my_lib:Bat_case_cr1025"
+		(property "Footprint" "my_lib:Bat_case_cr1025_1"
 			(at 43.18 96.266 90)
 			(hide yes)
 			(show_name no)
@@ -2983,7 +2983,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "my_lib:Bat_case_cr1025"
+		(property "Footprint" "my_lib:Bat_case_cr1025_1"
 			(at 57.15 96.266 90)
 			(hide yes)
 			(show_name no)
